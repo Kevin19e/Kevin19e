@@ -147,7 +147,7 @@ Right now I'm focused on AI-powered automation, multilingual voice interfaces, a
 </td>
 <td align="center" width="96">
 <img src="icons/vs-code.svg" width="48" height="48" alt="VS Code" />
-<br>VS Code
+<br>VS&nbsp;Code
 </td>
 <td align="center" width="96">
 <img src="icons/slack.svg" width="48" height="48" alt="Slack" />
